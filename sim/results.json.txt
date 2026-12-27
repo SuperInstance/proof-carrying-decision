@@ -1,0 +1,416 @@
+SENSITIVITY {
+ "sig=0.05": {
+  "constrained_opt": {
+   "mean_pay": 29.100334818482438,
+   "mean_regret_vs_feasible_oracle": 0.017655463174434737,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 0.0
+  },
+  "constrained_prop": {
+   "mean_pay": 28.954037718526948,
+   "mean_regret_vs_feasible_oracle": 0.1639525631298886,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 3.907985046680551e-16
+  },
+  "unconstr_spend90": {
+   "mean_pay": 30.4563915010592,
+   "mean_regret_vs_feasible_oracle": -1.3384012194023491,
+   "violation_rate": 0.984,
+   "mean_violation_mag": 23.004914085207716
+  },
+  "unconstr_spend100": {
+   "mean_pay": 32.10385548438052,
+   "mean_regret_vs_feasible_oracle": -2.9858652027236827,
+   "violation_rate": 1.0,
+   "mean_violation_mag": 36.647420652869265
+  },
+  "penalty_0.01": {
+   "mean_pay": 0.0,
+   "mean_regret_vs_feasible_oracle": 0.0,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 0.0
+  },
+  "penalty_0.1": {
+   "mean_pay": 0.0,
+   "mean_regret_vs_feasible_oracle": 0.0,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 0.0
+  },
+  "penalty_1.0": {
+   "mean_pay": 0.0,
+   "mean_regret_vs_feasible_oracle": 0.0,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 0.0
+  },
+  "_oracle": {
+   "feasible_oracle_pay": 29.117990281656915,
+   "unconstrained_oracle_pay": 32.132736145604646,
+   "interval_coverage": 1.0,
+   "interval_rel_width": 0.16503881603183695
+  },
+  "_cert": {
+   "python_verify_us": 24.85771412500526,
+   "cert_floats": 42
+  }
+ },
+ "sig=0.15": {
+  "constrained_opt": {
+   "mean_pay": 28.9666988389707,
+   "mean_regret_vs_feasible_oracle": 0.1512914426862426,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 0.0
+  },
+  "constrained_prop": {
+   "mean_pay": 28.869402558461665,
+   "mean_regret_vs_feasible_oracle": 0.2485877231951715,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 4.973799150320702e-16
+  },
+  "unconstr_spend90": {
+   "mean_pay": 30.240324130118125,
+   "mean_regret_vs_feasible_oracle": -1.122333848461242,
+   "violation_rate": 0.983,
+   "mean_violation_mag": 23.523008983165152
+  },
+  "unconstr_spend100": {
+   "mean_pay": 31.876100477641074,
+   "mean_regret_vs_feasible_oracle": -2.758110195984222,
+   "violation_rate": 1.0,
+   "mean_violation_mag": 37.2223703175669
+  },
+  "penalty_0.01": {
+   "mean_pay": 0.0,
+   "mean_regret_vs_feasible_oracle": 0.0,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 0.0
+  },
+  "penalty_0.1": {
+   "mean_pay": 0.0,
+   "mean_regret_vs_feasible_oracle": 0.0,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 0.0
+  },
+  "penalty_1.0": {
+   "mean_pay": 0.0,
+   "mean_regret_vs_feasible_oracle": 0.0,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 0.0
+  },
+  "_oracle": {
+   "feasible_oracle_pay": 29.117990281656915,
+   "unconstrained_oracle_pay": 32.132736145604646,
+   "interval_coverage": 1.0,
+   "interval_rel_width": 0.5089758174275176
+  },
+  "_cert": {
+   "python_verify_us": 22.539642599997478,
+   "cert_floats": 42
+  }
+ },
+ "sig=0.6": {
+  "constrained_opt": {
+   "mean_pay": 27.742507596573894,
+   "mean_regret_vs_feasible_oracle": 1.3754826850829982,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 2.1316282072803006e-17
+  },
+  "constrained_prop": {
+   "mean_pay": 27.793713928592265,
+   "mean_regret_vs_feasible_oracle": 1.324276353064659,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 6.323830348264891e-16
+  },
+  "unconstr_spend90": {
+   "mean_pay": 27.270612689900126,
+   "mean_regret_vs_feasible_oracle": 1.847377591756783,
+   "violation_rate": 0.9965,
+   "mean_violation_mag": 33.60228681542067
+  },
+  "unconstr_spend100": {
+   "mean_pay": 28.74574976279182,
+   "mean_regret_vs_feasible_oracle": 0.37224051886508175,
+   "violation_rate": 1.0,
+   "mean_violation_mag": 48.59525122138198
+  },
+  "penalty_0.01": {
+   "mean_pay": 0.0,
+   "mean_regret_vs_feasible_oracle": 0.0,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 0.0
+  },
+  "penalty_0.1": {
+   "mean_pay": 0.0,
+   "mean_regret_vs_feasible_oracle": 0.0,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 0.0
+  },
+  "penalty_1.0": {
+   "mean_pay": 0.0,
+   "mean_regret_vs_feasible_oracle": 0.0,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 0.0
+  },
+  "_oracle": {
+   "feasible_oracle_pay": 29.117990281656915,
+   "unconstrained_oracle_pay": 32.132736145604646,
+   "interval_coverage": 0.995,
+   "interval_rel_width": 3.0817250672782954
+  },
+  "_cert": {
+   "python_verify_us": 24.414280149994738,
+   "cert_floats": 42
+  }
+ }
+}
+SNAP worst-regret-across-c {
+ "immediate": 0.15359371554302095,
+ "fixed5": 0.17161225392330215,
+ "fixed10": 0.540529361407376,
+ "deadband0.2": 0.1163330118000358,
+ "deadband0.4": 0.07506730896736144,
+ "deadband0.6": 0.08456254671449737,
+ "deadband0.9": 0.2877313068041538
+}
+{
+ "A": {
+  "constrained_opt": {
+   "mean_pay": 33.30232388062975,
+   "mean_regret_vs_feasible_oracle": 0.8838049248930193,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 2.4868995751603507e-17
+  },
+  "constrained_prop": {
+   "mean_pay": 33.18541136825914,
+   "mean_regret_vs_feasible_oracle": 1.000717437263604,
+   "violation_rate": 0.0,
+   "mean_violation_mag": 5.790923296444817e-16
+  },
+  "unconstr_spend90": {
+   "mean_pay": 32.95053622773458,
+   "mean_regret_vs_feasible_oracle": 1.2355925777881334,
+   "violation_rate": 0.98725,
+   "mean_violation_mag": 17.388642136988242
+  },
+  "unconstr_spend100": {
+   "mean_pay": 34.73291486784477,
+   "mean_regret_vs_feasible_oracle": -0.5467860623219306,
+   "violation_rate": 1.0,
+   "mean_violation_mag": 30.97994830716177
+  },
+  "penalty_0.01": {
+   "mean_pay": 33.37360478353568,
+   "mean_regret_vs_feasible_oracle": 0.8125240219869793,
+   "violation_rate": 0.40525,
+   "mean_violation_mag": 0.6001106294863444
+  },
+  "penalty_0.1": {
+   "mean_pay": 33.34682715673118,
+   "mean_regret_vs_feasible_oracle": 0.8393016487915733,
+   "violation_rate": 0.40525,
+   "mean_violation_mag": 0.13157158952462594
+  },
+  "penalty_1.0": {
+   "mean_pay": 33.33827900986294,
+   "mean_regret_vs_feasible_oracle": 0.8478497956598069,
+   "violation_rate": 0.40525,
+   "mean_violation_mag": 0.015020343105138724
+  },
+  "_oracle": {
+   "feasible_oracle_pay": 34.18612880552281,
+   "unconstrained_oracle_pay": 36.38562568569463,
+   "interval_coverage": 0.997,
+   "interval_rel_width": 1.363807681943014
+  },
+  "_cert": {
+   "python_verify_us": 39.17323724999733,
+   "cert_floats": 42
+  }
+ },
+ "B": {
+  "c=0.005": {
+   "immediate": {
+    "mean_net": -0.2388182491463327,
+    "mean_t": 1.0
+   },
+   "fixed5": {
+    "mean_net": -0.09351889427337337,
+    "mean_t": 5.0
+   },
+   "fixed10": {
+    "mean_net": -0.08522453360331175,
+    "mean_t": 10.0
+   },
+   "deadband0.2": {
+    "mean_net": -0.20155754540334755,
+    "mean_t": 1.17245
+   },
+   "deadband0.4": {
+    "mean_net": -0.1602918425706732,
+    "mean_t": 1.8202
+   },
+   "deadband0.6": {
+    "mean_net": -0.12228248384098665,
+    "mean_t": 3.2899
+   },
+   "deadband0.9": {
+    "mean_net": -0.09844824162260261,
+    "mean_t": 6.48405
+   },
+   "oracle_t1": {
+    "mean_net": -0.005,
+    "mean_t": 1.0
+   }
+  },
+  "c=0.02": {
+   "immediate": {
+    "mean_net": -0.2515775872446451,
+    "mean_t": 1.0
+   },
+   "fixed5": {
+    "mean_net": -0.17065885548026136,
+    "mean_t": 5.0
+   },
+   "fixed10": {
+    "mean_net": -0.23733362751639453,
+    "mean_t": 10.0
+   },
+   "deadband0.2": {
+    "mean_net": -0.21753232610694284,
+    "mean_t": 1.16815
+   },
+   "deadband0.4": {
+    "mean_net": -0.18634307543052891,
+    "mean_t": 1.8135
+   },
+   "deadband0.6": {
+    "mean_net": -0.17641648074966815,
+    "mean_t": 3.29565
+   },
+   "deadband0.9": {
+    "mean_net": -0.19729850088390072,
+    "mean_t": 6.4598
+   },
+   "oracle_t1": {
+    "mean_net": -0.02,
+    "mean_t": 1.0
+   }
+  },
+  "c=0.08": {
+   "immediate": {
+    "mean_net": -0.3249861168528408,
+    "mean_t": 1.0
+   },
+   "fixed5": {
+    "mean_net": -0.4689227646271197,
+    "mean_t": 5.0
+   },
+   "fixed10": {
+    "mean_net": -0.8378398721111935,
+    "mean_t": 10.0
+   },
+   "deadband0.2": {
+    "mean_net": -0.29731051070381753,
+    "mean_t": 1.1681
+   },
+   "deadband0.4": {
+    "mean_net": -0.3023673450721414,
+    "mean_t": 1.8067
+   },
+   "deadband0.6": {
+    "mean_net": -0.3818730574183149,
+    "mean_t": 3.3316
+   },
+   "deadband0.9": {
+    "mean_net": -0.5850418175079714,
+    "mean_t": 6.41855
+   },
+   "oracle_t1": {
+    "mean_net": -0.08,
+    "mean_t": 1.0
+   }
+  }
+ },
+ "C": {
+  "delta=0.0": {
+   "mean_net": 32.80951599406707,
+   "mean_regret": 0.621978330663871,
+   "realloc_rate": 0.99975
+  },
+  "delta=0.4": {
+   "mean_net": 32.83472005152458,
+   "mean_regret": 0.6169115013606498,
+   "realloc_rate": 0.8405
+  },
+  "delta=1.0": {
+   "mean_net": 32.90650442017223,
+   "mean_regret": 0.6108208933933709,
+   "realloc_rate": 0.54475
+  },
+  "delta=2.0": {
+   "mean_net": 32.989617294794,
+   "mean_regret": 0.6324187875280369,
+   "realloc_rate": 0.22025
+  },
+  "delta=3.0": {
+   "mean_net": 32.989496111589965,
+   "mean_regret": 0.6820288352738288,
+   "realloc_rate": 0.102
+  },
+  "delta=5.0": {
+   "mean_net": 32.79688999957409,
+   "mean_regret": 0.9099189587297807,
+   "realloc_rate": 0.027
+  }
+ }
+}
+
+| policy | pay | regret vs feas-oracle | viol rate | viol mag |
+|---|---|---|---|---|
+| constrained_opt | 33.302 | 0.884 | 0.000 | 0.000 |
+| constrained_prop | 33.185 | 1.001 | 0.000 | 0.000 |
+| unconstr_spend90 | 32.951 | 1.236 | 0.987 | 17.389 |
+| unconstr_spend100 | 34.733 | -0.547 | 1.000 | 30.980 |
+| penalty_0.01 | 33.374 | 0.813 | 0.405 | 0.600 |
+| penalty_0.1 | 33.347 | 0.839 | 0.405 | 0.132 |
+| penalty_1.0 | 33.338 | 0.848 | 0.405 | 0.015 |
+_oracle {'feasible_oracle_pay': 34.18612880552281, 'unconstrained_oracle_pay': 36.38562568569463, 'interval_coverage': 0.997, 'interval_rel_width': 1.363807681943014}
+_cert {'python_verify_us': 39.17323724999733, 'cert_floats': 42}
+
+Snap c=0.005: immediate net=-0.239 t=1.0, fixed5 net=-0.094 t=5.0, fixed10 net=-0.085 t=10.0, deadband0.2 net=-0.202 t=1.2, deadband0.4 net=-0.160 t=1.8, deadband0.6 net=-0.122 t=3.3, deadband0.9 net=-0.098 t=6.5, oracle_t1 net=-0.005 t=1.0
+
+Snap c=0.02: immediate net=-0.252 t=1.0, fixed5 net=-0.171 t=5.0, fixed10 net=-0.237 t=10.0, deadband0.2 net=-0.218 t=1.2, deadband0.4 net=-0.186 t=1.8, deadband0.6 net=-0.176 t=3.3, deadband0.9 net=-0.197 t=6.5, oracle_t1 net=-0.020 t=1.0
+
+Snap c=0.08: immediate net=-0.325 t=1.0, fixed5 net=-0.469 t=5.0, fixed10 net=-0.838 t=10.0, deadband0.2 net=-0.297 t=1.2, deadband0.4 net=-0.302 t=1.8, deadband0.6 net=-0.382 t=3.3, deadband0.9 net=-0.585 t=6.4, oracle_t1 net=-0.080 t=1.0
+
+Realloc deadband: {
+ "delta=0.0": {
+  "mean_net": 32.80951599406707,
+  "mean_regret": 0.621978330663871,
+  "realloc_rate": 0.99975
+ },
+ "delta=0.4": {
+  "mean_net": 32.83472005152458,
+  "mean_regret": 0.6169115013606498,
+  "realloc_rate": 0.8405
+ },
+ "delta=1.0": {
+  "mean_net": 32.90650442017223,
+  "mean_regret": 0.6108208933933709,
+  "realloc_rate": 0.54475
+ },
+ "delta=2.0": {
+  "mean_net": 32.989617294794,
+  "mean_regret": 0.6324187875280369,
+  "realloc_rate": 0.22025
+ },
+ "delta=3.0": {
+  "mean_net": 32.989496111589965,
+  "mean_regret": 0.6820288352738288,
+  "realloc_rate": 0.102
+ },
+ "delta=5.0": {
+  "mean_net": 32.79688999957409,
+  "mean_regret": 0.9099189587297807,
+  "realloc_rate": 0.027
+ }
+}

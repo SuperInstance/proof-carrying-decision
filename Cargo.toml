@@ -1,0 +1,18 @@
+[package]
+name = "proof-carrying-decision"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Advisor-only constraint-native decisions: budget allocation feasible by construction, deadband snap timing, honest uncertainty bounds, and proof-carrying decision certificates a checker can verify in O(n)"
+repository = "https://github.com/SuperInstance/proof-carrying-decision"
+homepage = "https://github.com/SuperInstance/proof-carrying-decision"
+documentation = "https://docs.rs/proof-carrying-decision"
+readme = "README.md"
+keywords = ["decision", "allocation", "certificate", "uncertainty", "advisor"]
+categories = ["mathematics", "science"]
+exclude = ["sim/*"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
