@@ -47,6 +47,7 @@
 //!
 //! Zero dependencies. MIT.
 
+#![forbid(unsafe_code)]
 use std::fmt;
 
 // ---------------------------------------------------------------- errors
@@ -683,5 +684,12 @@ impl Certificate {
     /// [`identified_set`].
     pub fn identified_set(&self) -> Vec<usize> {
         identified_set(&self.value_bounds)
+    }
+}
+
+impl BudgetSpec {
+    /// Lego stud: audit violation magnitude of `x` against this spec.
+    pub fn max_constraint_error(&self, x: &[f64]) -> f64 {
+        self.audit(x).violation_magnitude()
     }
 }

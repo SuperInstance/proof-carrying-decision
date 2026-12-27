@@ -1,6 +1,6 @@
 [package]
 name = "proof-carrying-decision"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "MIT"
 description = "Advisor-only constraint-native decisions: budget allocation feasible by construction, deadband snap timing, honest uncertainty bounds, and proof-carrying decision certificates a checker can verify in O(n)"
